@@ -24,7 +24,7 @@
 
 ## 📖 Project Overview
 
-Amruta Dhaanya is a real-world digital commerce platform designed to connect local growers with households in Warangal and Hanamkonda, India.
+Amruta Dhaanya is a real-world digital commerce platform designed to connect local growers with households in Warangal, Hanamkonda and Kazipet, India.
 
 The platform integrates a hybrid Android application, responsive web frontend, API-driven backend and structured data management system to support fresh produce discovery, inventory management, customer ordering and delivery operations.
 
