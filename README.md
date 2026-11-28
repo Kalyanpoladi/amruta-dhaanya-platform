@@ -1,7 +1,7 @@
 
 <div align="center">
 
-<img src="./AMD%20i.png" alt="Amruta Dhaanya Official Logo" width="180"/>
+<img src="./project-banner.png" alt="Amruta Dhaanya Digital Commerce and Data Engineering Platform" width="100%"/>
 
 # AMRUTA DHAANYA
 
