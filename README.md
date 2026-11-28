@@ -41,9 +41,53 @@ This project demonstrates the practical application of software engineering, dat
 - Improve data accuracy and inventory visibility.
 - Provide a consistent mobile and web shopping experience.
 
+
 ## 📱 Application Showcase
 
-Application screenshots and demonstrations will be added here.
+Explore the Amruta Dhaanya Android application, from fresh produce discovery to customer request confirmation.
+
+### Product Discovery & Shopping
+
+<table>
+  <tr>
+    <th>Home Screen</th>
+    <th>Fresh Products</th>
+    <th>Fresh Baskets</th>
+  </tr>
+  <tr>
+    <td><img src="./screenshots/home.png" width="250" alt="Home Screen"/></td>
+    <td><img src="./screenshots/products.png" width="250" alt="Product Catalogue"/></td>
+    <td><img src="./screenshots/baskets.png" width="250" alt="Fresh Baskets"/></td>
+  </tr>
+  <tr>
+    <td>Native application navigation</td>
+    <td>Live product availability</td>
+    <td>Curated fresh produce baskets</td>
+  </tr>
+</table>
+
+### Checkout & Order Processing
+
+<table>
+  <tr>
+    <th>Shopping Cart</th>
+    <th>Checkout</th>
+    <th>Request Confirmation</th>
+  </tr>
+  <tr>
+    <td><img src="./screenshots/cart.png" width="250" alt="Shopping Cart"/></td>
+    <td><img src="./screenshots/checkout.png" width="250" alt="Checkout"/></td>
+    <td><img src="./screenshots/confirmation.png" width="250" alt="Request Confirmation"/></td>
+  </tr>
+  <tr>
+    <td>Quantity and pricing management</td>
+    <td>Delivery and location integration</td>
+    <td>Request confirmation and PDF receipt</td>
+  </tr>
+</table>
+
+> Actual application screenshots demonstrating the end-to-end customer shopping experience.
+
 
 ## 🏗️ System Architecture
 
