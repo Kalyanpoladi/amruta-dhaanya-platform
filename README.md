@@ -1,7 +1,9 @@
 
 <div align="center">
 
-# 🌿 AMRUTA DHAANYA
+<img src="./amruta-logo.png" alt="Amruta Dhaanya Official Logo" width="180"/>
+
+# AMRUTA DHAANYA
 
 ### End-to-End Digital Commerce & Data Engineering Platform
 
