@@ -1,7 +1,7 @@
 
 <div align="center">
 
-<img src="./amruta-logo.png" alt="Amruta Dhaanya Official Logo" width="180"/>
+<img src="./AMD%20i.png" alt="Amruta Dhaanya Official Logo" width="180"/>
 
 # AMRUTA DHAANYA
 
